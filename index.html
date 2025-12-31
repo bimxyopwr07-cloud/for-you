@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year 2026 ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#000;color:#fff;overflow:hidden}
+
+/* INTRO */
+#intro{
+    position:fixed;inset:0;
+    background:radial-gradient(circle,#1a2a6c,#000);
+    display:flex;flex-direction:column;
+    justify-content:center;align-items:center;
+    z-index:999;
+}
+#countdown{font-size:6rem;font-weight:700;animation:pulse 1s infinite}
+#year{
+    font-size:5rem;font-weight:700;
+    letter-spacing:10px;
+    opacity:0;
+    text-shadow:0 0 40px #ffb6c1;
+}
+#subtitle{margin-top:20px;font-size:1.2rem;opacity:.85}
+
+@keyframes pulse{
+    0%{transform:scale(1)}
+    50%{transform:scale(1.25)}
+    100%{transform:scale(1)}
+}
+@keyframes zoomYear{
+    from{transform:scale(.2);opacity:0}
+    to{transform:scale(1.3);opacity:1}
+}
+
+/* MAIN */
+#main{
+    display:none;
+    min-height:100vh;
+    background:radial-gradient(circle at top,#1a2a6c,#0f2027,#000);
+}
+.container{max-width:900px;margin:auto;padding:60px 20px;text-align:center}
+
+h1{font-family:'Great Vibes',cursive;font-size:4rem;color:#ffd1dc}
+h2{color:#ffb6c1;margin-bottom:35px}
+
+.menu{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;margin-bottom:30px;
+}
+.menu button{
+    padding:16px;border:none;border-radius:35px;
+    background:linear-gradient(45deg,#ff758c,#ff7eb3);
+    color:#fff;cursor:pointer;transition:.3s;
+}
+.menu button:hover{transform:scale(1.1);box-shadow:0 0 25px #ffb6c1}
+
+.progress{height:8px;background:rgba(255,255,255,.2);border-radius:10px;overflow:hidden;margin-top:8px}
+.progress div{height:100%;width:0%;background:#ffd1dc;transition:.4s}
+
+.section{
+    display:none;
+    background:rgba(255,255,255,.1);
+    backdrop-filter:blur(14px);
+    border-radius:30px;
+    padding:40px;
+    animation:fadeUp 1.2s ease;
+}
+.section.active{display:block}
+
+p{font-size:1.05rem;line-height:2.2;margin-bottom:22px}
+.highlight{color:#ffd1dc;font-weight:500}
+
+@keyframes fadeUp{
+    from{opacity:0;transform:translateY(40px)}
+    to{opacity:1;transform:translateY(0)}
+}
+
+/* FIREWORK */
+canvas{position:fixed;inset:0;z-index:-1}
+
+/* HEART FLOAT */
+.heart{
+    position:fixed;
+    font-size:18px;
+    color:#ff9aa2;
+    animation:floatUp 7s linear forwards;
+}
+@keyframes floatUp{
+    from{transform:translateY(0);opacity:1}
+    to{transform:translateY(-120vh);opacity:0}
+}
+</style>
+</head>
+
+<body>
+
+<div id="intro">
+    <div id="countdown">5</div>
+    <div id="year">2026</div>
+    <div id="subtitle">awal baru, cerita baru, dan perasaan yang sama…</div>
+</div>
+
+<canvas id="fx"></canvas>
+
+<!-- MAIN -->
+<div id="main">
+<div class="container">
+    <h1>Happy New Year</h1>
+    <h2>Untuk <span class="highlight">MANDA ❤️</span></h2>
+
+    <div class="menu">
+        <div><button onclick="unlock(1)">Tentang Kamu</button><div class="progress"><div id="bar1"></div></div></div>
+        <div><button onclick="unlock(2)">Harapanku Untukmu</button><div class="progress"><div id="bar2"></div></div></div>
+        <div><button onclick="unlock(3)">Tentang Kita</button><div class="progress"><div id="bar3"></div></div></div>
+        <div><button onclick="unlock(4)">Masa Depan</button><div class="progress"><div id="bar4"></div></div></div>
+    </div>
+
+    <div id="s1" class="section">
+        <p>
+            Manda, semakin waktu berjalan, aku semakin yakin bahwa kamu bukan hadir
+            hanya untuk singgah. Kamu adalah bagian dari perjalanan hidupku yang
+            paling aku jaga. Bersamamu aku belajar bahwa cinta tidak selalu ramai,
+            tapi selalu menenangkan.
+        </p>
+        <p>
+            Kamu adalah alasan kenapa aku ingin pulang dengan hati yang tenang,
+            alasan kenapa aku ingin menjadi versi diriku yang lebih dewasa,
+            dan alasan kenapa aku percaya bahwa perasaan bisa bertahan lama
+            jika dijaga dengan tulus.
+        </p>
+    </div>
+
+    <div id="s2" class="section">
+        <p>
+            Di tahun 2026 ini, harapanku untukmu tidak berlebihan.
+            Aku hanya ingin kamu sehat, merasa aman menjadi dirimu sendiri,
+            dan tidak pernah merasa sendirian menghadapi hidup.
+        </p>
+        <p>
+            Jika suatu hari kamu lelah, semoga kamu selalu tahu
+            bahwa ada aku yang siap mendengarkan tanpa menghakimi,
+            dan menemani tanpa syarat.
+        </p>
+    </div>
+
+    <div id="s3" class="section">
+        <p>
+            Tentang kita, aku tidak meminta hubungan yang sempurna.
+            Aku hanya ingin hubungan yang mau belajar,
+            mau bertahan, dan mau tumbuh.
+        </p>
+        <p>
+            Jika nanti kita berbeda pendapat,
+            semoga kita memilih bicara, bukan pergi.
+            Memahami, bukan menyakiti.
+        </p>
+    </div>
+
+    <div id="s4" class="section">
+        <p>
+            Aku tidak tahu bagaimana masa depan akan terbentuk,
+            tapi aku tahu dengan siapa aku ingin menjalaninya.
+        </p>
+        <p>
+            Selamat Tahun Baru, Manda.
+            Jika kamu masih mau,
+            aku ingin tetap di sini,
+            hari ini, tahun ini,
+            dan selama waktu masih memberi kita kesempatan.
+        </p>
+    </div>
+</div>
+</div>
+
+<audio id="introMusic" src="https://cdn.pixabay.com/audio/2023/12/15/audio_9a30c08cde.mp3"></audio>
+<audio id="menuMusic" src="https://cdn.pixabay.com/audio/2022/10/25/audio_9467f24e9c.mp3" loop></audio>
+<audio id="deepMusic" src="https://cdn.pixabay.com/audio/2023/04/12/audio_6fda30fa39.mp3" loop></audio>
+
+<script>
+/* INTRO */
+const countdown=document.getElementById("countdown");
+const year=document.getElementById("year");
+const intro=document.getElementById("intro");
+const main=document.getElementById("main");
+const introMusic=document.getElementById("introMusic");
+const menuMusic=document.getElementById("menuMusic");
+const deepMusic=document.getElementById("deepMusic");
+
+introMusic.play();
+let n=5;
+const timer=setInterval(()=>{
+    n--;
+    if(n>0){
+        countdown.innerText=n;
+        heartFirework();
+    }else{
+        clearInterval(timer);
+        countdown.style.display="none";
+        year.style.opacity=1;
+        year.style.animation="zoomYear 1.5s ease forwards";
+        heartFirework();heartFirework();
+        setTimeout(()=>{
+            intro.style.display="none";
+            main.style.display="block";
+            introMusic.pause();
+            menuMusic.play();
+        },2000);
+    }
+},1000);
+
+/* MENU UNLOCK */
+const need=[0,3,4,5,6],count=[0,0,0,0,0];
+function unlock(n){
+    count[n]++;
+    document.getElementById("bar"+n).style.width=Math.min(count[n]/need[n]*100,100)+"%";
+    if(count[n]===need[n]){
+        document.querySelectorAll(".section").forEach(s=>s.classList.remove("active"));
+        document.getElementById("s"+n).classList.add("active");
+        menuMusic.pause();
+        deepMusic.play();
+        heartFirework();
+    }
+}
+
+/* FIREWORK HEART */
+const canvas=document.getElementById("fx"),ctx=canvas.getContext("2d");
+canvas.width=innerWidth;canvas.height=innerHeight;
+let particles=[];
+
+function heartFirework(){
+    for(let i=0;i<120;i++){
+        const t=i/120*Math.PI*2;
+        const x=16*Math.pow(Math.sin(t),3);
+        const y=-(13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t));
+        particles.push({
+            x:canvas.width/2,
+            y:canvas.height/2,
+            vx:x*0.4,
+            vy:y*0.4,
+            life:80
+        });
+    }
+}
+
+(function animate(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    particles.forEach((p,i)=>{
+        p.x+=p.vx;p.y+=p.vy;p.life--;
+        ctx.fillStyle="rgba(255,105,180,.9)";
+        ctx.fillRect(p.x,p.y,3,3);
+        if(p.life<=0)particles.splice(i,1);
+    });
+    requestAnimationFrame(animate);
+})();
+
+/* FLOATING HEARTS */
+setInterval(()=>{
+    const h=document.createElement("div");
+    h.className="heart";
+    h.innerHTML="❤️";
+    h.style.left=Math.random()*100+"vw";
+    h.style.bottom="-20px";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),7000);
+},500);
+</script>
+
+</body>
+</html>
